@@ -1,20 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
- name: docker-practice
+  name: docker-practice
 spec:
- replicas: 3
- selector:
-  matchLabels:
-   app: docker-practice
- template:
-  metadata:
-   labels:
-    app: docker-practice
-  spec:
-   containers:
-    - name: docker-practice
-    image: docker-practice:v1
-    imagePullPolicy: Never
-    ports:
-     - containerPort: 5173
+  replicas: 3
+  selector:
+    matchLabels:
+      app: docker-practice
+  template:
+    metadata:
+      labels:
+        app: docker-practice
+    spec:
+      containers:
+        - name: docker-practice
+          image: docker-practice:v1
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 5173
